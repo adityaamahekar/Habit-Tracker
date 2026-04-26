@@ -1,0 +1,146 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+    transition: all 0.3s ease;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Heading */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Input */
+input {
+    padding: 10px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Button */
+button {
+    padding: 10px 14px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* List */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* List Items */
+li {
+    background: white;
+    margin: 12px auto;
+    padding: 12px;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: scale(1.03);
+}
+
+/* Completed habit */
+.done {
+    text-decoration: line-through;
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+/* 🌙 Dark Mode */
+.dark {
+    background: linear-gradient(135deg, #1e1e1e, #121212);
+    color: #f1f1f1;
+}
+
+.dark h1 {
+    color: #ffffff;
+}
+
+.dark input {
+    background: #1e1e1e;
+    color: white;
+    border: 1px solid #444;
+}
+
+.dark input:focus {
+    border-color: #8b9dfc;
+}
+
+.dark li {
+    background: #1e1e1e;
+    box-shadow: 0 4px 10px rgba(255,255,255,0.05);
+}
+
+.dark button {
+    background: #8b9dfc;
+}
+
+.dark button:hover {
+    background: #6c7df0;
+}
+
+.container {
+    max-width: 400px;
+    margin: auto;
+}
+
+.subtitle {
+    color: gray;
+    margin-bottom: 15px;
+}
+
+.input-section {
+    margin-bottom: 10px;
+}
+
+.actions {
+    margin-bottom: 20px;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: gray;
+}
